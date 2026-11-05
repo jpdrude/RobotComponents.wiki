@@ -1,5 +1,3 @@
-# Robot Components Learning Wiki
-
 **The wiki has moved to its own site: https://jpdrude.github.io/RobotComponents/**
 
 It documents every component of this fork with inputs and outputs, downloadable example
